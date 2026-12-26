@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Elferkönig</title>
+<meta name="claude:search" content="Elferkönig ist ein 3D-Browserspiel von Fast-Shift_J Studios: ein Elfmeterschießen (Penalty Shootout) im Nachtstadion mit Flutlicht. Man wischt zum Schießen, wählt beim Halten schnell eine Ecke, spielt ein Turnier mit acht erfundenen Teams in drei Schwierigkeitsstufen oder zu zweit an einem Gerät. Fußballspiel mit Maus und Touch, lernendem KI-Torwart und Zeitlupe.">
+<meta name="theme-color" content="#0a1f24">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Spielfeld"></canvas>
+<canvas id="ink" aria-hidden="true"></canvas>
+
+<div id="hud" hidden>
+  <div id="bars" aria-hidden="true"></div>
+  <div id="top">
+    <div id="score" role="status" aria-live="polite"></div>
+    <div class="icons">
+      <button id="bSound" class="ico" data-a="sound" aria-label="Ton an oder aus"></button>
+      <button id="bPause" class="ico" data-a="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+    </div>
+  </div>
+  <div id="cam" hidden><span>Schützen-Kamera</span></div>
+  <div id="pad" hidden aria-label="Torwart wählt eine Ecke"></div>
+  <div id="mem" hidden><div class="grid"></div><span>Merkt sich der Torwart</span></div>
+  <div id="call" aria-live="polite"><b></b><span></span></div>
+  <div id="foot"><div id="power" hidden><i></i><u></u><span>Kraft</span></div><p id="hint"></p></div>
+</div>
+<div id="wipe" aria-hidden="true"></div>
+<main id="ui"><section class="home"><h1>Elferkönig</h1><p class="load">Das Stadion wird beleuchtet …</p></section></main>
+
+<script src="js/three.min.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
